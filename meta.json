@@ -1,0 +1,21 @@
+{
+  "repo": "universal-trading-bot-setup",
+  "product": "Universal Trading Bot",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "universal-trading-bot",
+    "universal-trading-bot-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Universal Trading Bot Setup"
+}
